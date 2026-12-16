@@ -1,5 +1,8 @@
 # Deploying a Flask API
 
+Load Balancer DNS Name:
+http://afae7351fca8148a990f52c9072798ea-1333100514.us-east-2.elb.amazonaws.com
+
 This is the project starter repo for the course Server Deployment, Containerization, and Testing.
 
 In this project you will containerize and deploy a Flask API to a Kubernetes cluster using Docker, AWS EKS, CodePipeline, and CodeBuild.
@@ -85,4 +88,4 @@ Completing the project involves several steps:
 5. Create a CodePipeline pipeline triggered by GitHub checkins
 6. Create a CodeBuild stage which will build, test, and deploy your code
 
-For more detail about each of these steps, see the project lesson..
+For more detail about each of these steps, see the project lesson.
